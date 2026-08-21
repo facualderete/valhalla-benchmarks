@@ -1,4 +1,0 @@
-package com.falderete.valhalla.jmh_generated;
-public class ArrayStorageBenchmark_BenchmarkState_jmhType extends ArrayStorageBenchmark_BenchmarkState_jmhType_B3 {
-}
-

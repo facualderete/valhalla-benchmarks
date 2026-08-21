@@ -1,4 +1,0 @@
-package com.falderete.valhalla.jmh_generated;
-public class GenericBoundaryBenchmark_BenchmarkState_jmhType extends GenericBoundaryBenchmark_BenchmarkState_jmhType_B3 {
-}
-
