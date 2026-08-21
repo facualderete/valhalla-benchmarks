@@ -1,0 +1,24 @@
+=== Java ===
+openjdk 28-ea 2027-03-23
+OpenJDK Runtime Environment (build 28-ea+10-569)
+OpenJDK 64-Bit Server VM (build 28-ea+10-569, mixed mode, sharing)
+
+=== Javac ===
+javac 28-ea
+
+=== JAVA_HOME ===
+/Library/Java/JavaVirtualMachines/jdk-28.jdk/Contents/Home
+
+=== macOS ===
+ProductName:		macOS
+ProductVersion:		26.6
+BuildVersion:		25G72
+
+=== Architecture ===
+arm64
+
+=== CPU ===
+Apple M1 Pro
+
+=== Memory ===
+17179869184

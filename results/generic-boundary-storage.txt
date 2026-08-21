@@ -1,0 +1,1043 @@
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+10-569
+# VM invoker: /Library/Java/JavaVirtualMachines/jdk-28.jdk/Contents/Home/bin/java
+# VM options: --enable-preview --enable-preview
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray
+# Parameters: (size = 1000)
+
+# Run progress: 0.00% complete, ETA 00:03:00
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 0.830 us/op
+# Warmup Iteration   2: 0.696 us/op
+# Warmup Iteration   3: 0.700 us/op
+# Warmup Iteration   4: 0.731 us/op
+# Warmup Iteration   5: 0.704 us/op
+Iteration   1: 0.701 us/op
+                 gc.alloc.rate:      5465.105 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           14.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   2: 0.688 us/op
+                 gc.alloc.rate:      5563.015 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   3: 0.691 us/op
+                 gc.alloc.rate:      5540.102 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   4: 0.717 us/op
+                 gc.alloc.rate:      5339.933 MB/sec
+                 gc.alloc.rate.norm: 4016.005 B/op
+                 gc.count:           14.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   5: 0.694 us/op
+                 gc.alloc.rate:      5519.499 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           16.000 counts
+                 gc.time:            9.000 ms
+
+
+# Run progress: 5.56% complete, ETA 00:03:03
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 0.905 us/op
+# Warmup Iteration   2: 0.698 us/op
+# Warmup Iteration   3: 0.692 us/op
+# Warmup Iteration   4: 0.737 us/op
+# Warmup Iteration   5: 0.721 us/op
+Iteration   1: 0.691 us/op
+                 gc.alloc.rate:      5540.149 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           13.000 counts
+                 gc.time:            8.000 ms
+
+Iteration   2: 0.693 us/op
+                 gc.alloc.rate:      5529.253 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           14.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   3: 0.693 us/op
+                 gc.alloc.rate:      5527.807 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   4: 0.704 us/op
+                 gc.alloc.rate:      5441.349 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   5: 0.707 us/op
+                 gc.alloc.rate:      5417.484 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+
+# Run progress: 11.11% complete, ETA 00:02:48
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 0.791 us/op
+# Warmup Iteration   2: 0.718 us/op
+# Warmup Iteration   3: 0.693 us/op
+# Warmup Iteration   4: 0.780 us/op
+# Warmup Iteration   5: 0.734 us/op
+Iteration   1: 0.703 us/op
+                 gc.alloc.rate:      5448.479 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           14.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   2: 0.707 us/op
+                 gc.alloc.rate:      5419.882 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           14.000 counts
+                 gc.time:            8.000 ms
+
+Iteration   3: 0.698 us/op
+                 gc.alloc.rate:      5484.837 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   4: 0.712 us/op
+                 gc.alloc.rate:      5380.124 MB/sec
+                 gc.alloc.rate.norm: 4016.005 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   5: 0.700 us/op
+                 gc.alloc.rate:      5471.544 MB/sec
+                 gc.alloc.rate.norm: 4016.004 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+
+
+Result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray":
+  0.700 ±(99.9%) 0.009 us/op [Average]
+  (min, avg, max) = (0.688, 0.700, 0.717), stdev = 0.008
+  CI (99.9%): [0.691, 0.709] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray:gc.alloc.rate":
+  5472.571 ±(99.9%) 69.686 MB/sec [Average]
+  (min, avg, max) = (5339.933, 5472.571, 5563.015), stdev = 65.184
+  CI (99.9%): [5402.885, 5542.257] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray:gc.alloc.rate.norm":
+  4016.004 ±(99.9%) 0.001 B/op [Average]
+  (min, avg, max) = (4016.004, 4016.004, 4016.005), stdev = 0.001
+  CI (99.9%): [4016.004, 4016.005] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray:gc.count":
+  219.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (13.000, 14.600, 16.000), stdev = 0.737
+  CI (99.9%): [219.000, 219.000] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray:gc.time":
+  133.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (8.000, 8.867, 9.000), stdev = 0.352
+  CI (99.9%): [133.000, 133.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+10-569
+# VM invoker: /Library/Java/JavaVirtualMachines/jdk-28.jdk/Contents/Home/bin/java
+# VM options: --enable-preview --enable-preview
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray
+# Parameters: (size = 10000)
+
+# Run progress: 16.67% complete, ETA 00:02:36
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 7.827 us/op
+# Warmup Iteration   2: 6.849 us/op
+# Warmup Iteration   3: 6.841 us/op
+# Warmup Iteration   4: 6.884 us/op
+# Warmup Iteration   5: 8.138 us/op
+Iteration   1: 6.841 us/op
+                 gc.alloc.rate:      5576.913 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   2: 6.874 us/op
+                 gc.alloc.rate:      5551.331 MB/sec
+                 gc.alloc.rate.norm: 40016.044 B/op
+                 gc.count:           14.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   3: 6.814 us/op
+                 gc.alloc.rate:      5599.135 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   4: 6.848 us/op
+                 gc.alloc.rate:      5571.925 MB/sec
+                 gc.alloc.rate.norm: 40016.044 B/op
+                 gc.count:           16.000 counts
+                 gc.time:            10.000 ms
+
+Iteration   5: 6.774 us/op
+                 gc.alloc.rate:      5632.991 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           16.000 counts
+                 gc.time:            9.000 ms
+
+
+# Run progress: 22.22% complete, ETA 00:02:25
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 7.506 us/op
+# Warmup Iteration   2: 6.874 us/op
+# Warmup Iteration   3: 6.800 us/op
+# Warmup Iteration   4: 6.896 us/op
+# Warmup Iteration   5: 6.896 us/op
+Iteration   1: 6.780 us/op
+                 gc.alloc.rate:      5627.569 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           14.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   2: 6.893 us/op
+                 gc.alloc.rate:      5535.293 MB/sec
+                 gc.alloc.rate.norm: 40016.044 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   3: 6.823 us/op
+                 gc.alloc.rate:      5591.939 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   4: 6.807 us/op
+                 gc.alloc.rate:      5605.893 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           16.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   5: 6.803 us/op
+                 gc.alloc.rate:      5608.884 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           16.000 counts
+                 gc.time:            10.000 ms
+
+
+# Run progress: 27.78% complete, ETA 00:02:15
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 7.729 us/op
+# Warmup Iteration   2: 6.984 us/op
+# Warmup Iteration   3: 6.970 us/op
+# Warmup Iteration   4: 6.848 us/op
+# Warmup Iteration   5: 6.897 us/op
+Iteration   1: 6.847 us/op
+                 gc.alloc.rate:      5572.665 MB/sec
+                 gc.alloc.rate.norm: 40016.044 B/op
+                 gc.count:           14.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   2: 6.788 us/op
+                 gc.alloc.rate:      5621.285 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   3: 6.809 us/op
+                 gc.alloc.rate:      5603.495 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   4: 6.890 us/op
+                 gc.alloc.rate:      5538.033 MB/sec
+                 gc.alloc.rate.norm: 40016.044 B/op
+                 gc.count:           15.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   5: 6.755 us/op
+                 gc.alloc.rate:      5648.687 MB/sec
+                 gc.alloc.rate.norm: 40016.043 B/op
+                 gc.count:           17.000 counts
+                 gc.time:            10.000 ms
+
+
+
+Result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray":
+  6.823 ±(99.9%) 0.045 us/op [Average]
+  (min, avg, max) = (6.755, 6.823, 6.893), stdev = 0.042
+  CI (99.9%): [6.778, 6.868] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray:gc.alloc.rate":
+  5592.402 ±(99.9%) 36.659 MB/sec [Average]
+  (min, avg, max) = (5535.293, 5592.402, 5648.687), stdev = 34.291
+  CI (99.9%): [5555.744, 5629.061] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray:gc.alloc.rate.norm":
+  40016.043 ±(99.9%) 0.001 B/op [Average]
+  (min, avg, max) = (40016.043, 40016.043, 40016.044), stdev = 0.001
+  CI (99.9%): [40016.043, 40016.044] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray:gc.count":
+  228.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (14.000, 15.200, 17.000), stdev = 0.862
+  CI (99.9%): [228.000, 228.000] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createConcreteArray:gc.time":
+  138.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (9.000, 9.200, 10.000), stdev = 0.414
+  CI (99.9%): [138.000, 138.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+10-569
+# VM invoker: /Library/Java/JavaVirtualMachines/jdk-28.jdk/Contents/Home/bin/java
+# VM options: --enable-preview --enable-preview
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray
+# Parameters: (size = 1000)
+
+# Run progress: 33.33% complete, ETA 00:02:04
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 2.005 us/op
+# Warmup Iteration   2: 1.838 us/op
+# Warmup Iteration   3: 1.826 us/op
+# Warmup Iteration   4: 1.815 us/op
+# Warmup Iteration   5: 1.842 us/op
+Iteration   1: 1.807 us/op
+                 gc.alloc.rate:      10559.135 MB/sec
+                 gc.alloc.rate.norm: 20016.011 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   2: 1.808 us/op
+                 gc.alloc.rate:      10552.813 MB/sec
+                 gc.alloc.rate.norm: 20016.012 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   3: 1.798 us/op
+                 gc.alloc.rate:      10617.009 MB/sec
+                 gc.alloc.rate.norm: 20016.011 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   4: 1.824 us/op
+                 gc.alloc.rate:      10464.511 MB/sec
+                 gc.alloc.rate.norm: 20016.012 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   5: 1.791 us/op
+                 gc.alloc.rate:      10656.273 MB/sec
+                 gc.alloc.rate.norm: 20016.011 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            13.000 ms
+
+
+# Run progress: 38.89% complete, ETA 00:01:53
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 2.076 us/op
+# Warmup Iteration   2: 1.819 us/op
+# Warmup Iteration   3: 1.816 us/op
+# Warmup Iteration   4: 1.811 us/op
+# Warmup Iteration   5: 1.841 us/op
+Iteration   1: 1.799 us/op
+                 gc.alloc.rate:      10609.283 MB/sec
+                 gc.alloc.rate.norm: 20016.011 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   2: 1.819 us/op
+                 gc.alloc.rate:      10489.578 MB/sec
+                 gc.alloc.rate.norm: 20016.012 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   3: 1.819 us/op
+                 gc.alloc.rate:      10494.414 MB/sec
+                 gc.alloc.rate.norm: 20016.012 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   4: 1.825 us/op
+                 gc.alloc.rate:      10459.950 MB/sec
+                 gc.alloc.rate.norm: 20016.012 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   5: 2.346 us/op
+                 gc.alloc.rate:      8136.375 MB/sec
+                 gc.alloc.rate.norm: 20016.015 B/op
+                 gc.count:           17.000 counts
+                 gc.time:            11.000 ms
+
+
+# Run progress: 44.44% complete, ETA 00:01:43
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 2.182 us/op
+# Warmup Iteration   2: 1.848 us/op
+# Warmup Iteration   3: 1.826 us/op
+# Warmup Iteration   4: 1.822 us/op
+# Warmup Iteration   5: 1.825 us/op
+Iteration   1: 1.805 us/op
+                 gc.alloc.rate:      10574.363 MB/sec
+                 gc.alloc.rate.norm: 20016.011 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   2: 1.808 us/op
+                 gc.alloc.rate:      10554.426 MB/sec
+                 gc.alloc.rate.norm: 20016.011 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   3: 1.818 us/op
+                 gc.alloc.rate:      10497.579 MB/sec
+                 gc.alloc.rate.norm: 20016.012 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   4: 1.807 us/op
+                 gc.alloc.rate:      10560.951 MB/sec
+                 gc.alloc.rate.norm: 20016.011 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   5: 1.796 us/op
+                 gc.alloc.rate:      10628.205 MB/sec
+                 gc.alloc.rate.norm: 20016.011 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            14.000 ms
+
+
+
+Result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray":
+  1.845 ±(99.9%) 0.149 us/op [Average]
+  (min, avg, max) = (1.791, 1.845, 2.346), stdev = 0.139
+  CI (99.9%): [1.696, 1.993] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray:gc.alloc.rate":
+  10390.324 ±(99.9%) 669.721 MB/sec [Average]
+  (min, avg, max) = (8136.375, 10390.324, 10656.273), stdev = 626.457
+  CI (99.9%): [9720.603, 11060.045] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray:gc.alloc.rate.norm":
+  20016.012 ±(99.9%) 0.001 B/op [Average]
+  (min, avg, max) = (20016.011, 20016.012, 20016.015), stdev = 0.001
+  CI (99.9%): [20016.011, 20016.013] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray:gc.count":
+  330.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (17.000, 22.000, 23.000), stdev = 1.464
+  CI (99.9%): [330.000, 330.000] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray:gc.time":
+  199.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (11.000, 13.267, 14.000), stdev = 0.799
+  CI (99.9%): [199.000, 199.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+10-569
+# VM invoker: /Library/Java/JavaVirtualMachines/jdk-28.jdk/Contents/Home/bin/java
+# VM options: --enable-preview --enable-preview
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray
+# Parameters: (size = 10000)
+
+# Run progress: 50.00% complete, ETA 00:01:33
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 20.565 us/op
+# Warmup Iteration   2: 17.844 us/op
+# Warmup Iteration   3: 17.840 us/op
+# Warmup Iteration   4: 18.522 us/op
+# Warmup Iteration   5: 17.894 us/op
+Iteration   1: 17.891 us/op
+                 gc.alloc.rate:      10660.048 MB/sec
+                 gc.alloc.rate.norm: 200016.114 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   2: 17.964 us/op
+                 gc.alloc.rate:      10616.969 MB/sec
+                 gc.alloc.rate.norm: 200016.114 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            15.000 ms
+
+Iteration   3: 17.790 us/op
+                 gc.alloc.rate:      10720.621 MB/sec
+                 gc.alloc.rate.norm: 200016.113 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   4: 17.886 us/op
+                 gc.alloc.rate:      10663.045 MB/sec
+                 gc.alloc.rate.norm: 200016.113 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   5: 17.949 us/op
+                 gc.alloc.rate:      10625.768 MB/sec
+                 gc.alloc.rate.norm: 200016.114 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            14.000 ms
+
+
+# Run progress: 55.56% complete, ETA 00:01:22
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 28.573 us/op
+# Warmup Iteration   2: 18.303 us/op
+# Warmup Iteration   3: 18.801 us/op
+# Warmup Iteration   4: 18.602 us/op
+# Warmup Iteration   5: 18.454 us/op
+Iteration   1: 18.402 us/op
+                 gc.alloc.rate:      10364.226 MB/sec
+                 gc.alloc.rate.norm: 200016.117 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   2: 18.194 us/op
+                 gc.alloc.rate:      10482.718 MB/sec
+                 gc.alloc.rate.norm: 200016.116 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   3: 18.228 us/op
+                 gc.alloc.rate:      10462.768 MB/sec
+                 gc.alloc.rate.norm: 200016.116 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   4: 18.186 us/op
+                 gc.alloc.rate:      10487.275 MB/sec
+                 gc.alloc.rate.norm: 200016.115 B/op
+                 gc.count:           23.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   5: 18.304 us/op
+                 gc.alloc.rate:      10419.463 MB/sec
+                 gc.alloc.rate.norm: 200016.116 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+
+# Run progress: 61.11% complete, ETA 00:01:12
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 20.598 us/op
+# Warmup Iteration   2: 18.241 us/op
+# Warmup Iteration   3: 18.288 us/op
+# Warmup Iteration   4: 18.229 us/op
+# Warmup Iteration   5: 18.498 us/op
+Iteration   1: 18.317 us/op
+                 gc.alloc.rate:      10411.945 MB/sec
+                 gc.alloc.rate.norm: 200016.116 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            13.000 ms
+
+Iteration   2: 18.141 us/op
+                 gc.alloc.rate:      10513.056 MB/sec
+                 gc.alloc.rate.norm: 200016.115 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   3: 18.225 us/op
+                 gc.alloc.rate:      10464.534 MB/sec
+                 gc.alloc.rate.norm: 200016.116 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   4: 18.347 us/op
+                 gc.alloc.rate:      10395.648 MB/sec
+                 gc.alloc.rate.norm: 200016.116 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            14.000 ms
+
+Iteration   5: 18.235 us/op
+                 gc.alloc.rate:      10458.876 MB/sec
+                 gc.alloc.rate.norm: 200016.116 B/op
+                 gc.count:           22.000 counts
+                 gc.time:            15.000 ms
+
+
+
+Result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray":
+  18.137 ±(99.9%) 0.205 us/op [Average]
+  (min, avg, max) = (17.790, 18.137, 18.402), stdev = 0.192
+  CI (99.9%): [17.932, 18.342] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray:gc.alloc.rate":
+  10516.464 ±(99.9%) 119.469 MB/sec [Average]
+  (min, avg, max) = (10364.226, 10516.464, 10720.621), stdev = 111.751
+  CI (99.9%): [10396.995, 10635.933] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray:gc.alloc.rate.norm":
+  200016.115 ±(99.9%) 0.001 B/op [Average]
+  (min, avg, max) = (200016.113, 200016.115, 200016.117), stdev = 0.001
+  CI (99.9%): [200016.114, 200016.117] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray:gc.count":
+  334.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (22.000, 22.267, 23.000), stdev = 0.458
+  CI (99.9%): [334.000, 334.000] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createObjectArray:gc.time":
+  209.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (13.000, 13.933, 15.000), stdev = 0.594
+  CI (99.9%): [209.000, 209.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+10-569
+# VM invoker: /Library/Java/JavaVirtualMachines/jdk-28.jdk/Contents/Home/bin/java
+# VM options: --enable-preview --enable-preview
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.falderete.valhalla.GenericBoundaryBenchmark.createValueList
+# Parameters: (size = 1000)
+
+# Run progress: 66.67% complete, ETA 00:01:02
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4.246 us/op
+# Warmup Iteration   2: 4.327 us/op
+# Warmup Iteration   3: 2.692 us/op
+# Warmup Iteration   4: 2.696 us/op
+# Warmup Iteration   5: 2.747 us/op
+Iteration   1: 2.697 us/op
+                 gc.alloc.rate:      7085.300 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           17.000 counts
+                 gc.time:            10.000 ms
+
+Iteration   2: 2.685 us/op
+                 gc.alloc.rate:      7116.592 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            12.000 ms
+
+Iteration   3: 2.696 us/op
+                 gc.alloc.rate:      7087.264 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            10.000 ms
+
+Iteration   4: 2.699 us/op
+                 gc.alloc.rate:      7079.914 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   5: 2.696 us/op
+                 gc.alloc.rate:      7086.511 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            11.000 ms
+
+
+# Run progress: 72.22% complete, ETA 00:00:51
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4.231 us/op
+# Warmup Iteration   2: 4.292 us/op
+# Warmup Iteration   3: 2.683 us/op
+# Warmup Iteration   4: 2.707 us/op
+# Warmup Iteration   5: 2.746 us/op
+Iteration   1: 2.694 us/op
+                 gc.alloc.rate:      7091.809 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            10.000 ms
+
+Iteration   2: 2.682 us/op
+                 gc.alloc.rate:      7125.783 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   3: 2.708 us/op
+                 gc.alloc.rate:      7055.751 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   4: 2.699 us/op
+                 gc.alloc.rate:      7078.659 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   5: 2.715 us/op
+                 gc.alloc.rate:      7037.695 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            10.000 ms
+
+
+# Run progress: 77.78% complete, ETA 00:00:41
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4.563 us/op
+# Warmup Iteration   2: 4.327 us/op
+# Warmup Iteration   3: 2.705 us/op
+# Warmup Iteration   4: 2.723 us/op
+# Warmup Iteration   5: 2.714 us/op
+Iteration   1: 2.692 us/op
+                 gc.alloc.rate:      7099.466 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           17.000 counts
+                 gc.time:            10.000 ms
+
+Iteration   2: 2.706 us/op
+                 gc.alloc.rate:      7062.816 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   3: 2.702 us/op
+                 gc.alloc.rate:      7073.417 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            10.000 ms
+
+Iteration   4: 2.681 us/op
+                 gc.alloc.rate:      7126.768 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   5: 2.698 us/op
+                 gc.alloc.rate:      7083.026 MB/sec
+                 gc.alloc.rate.norm: 20040.017 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            11.000 ms
+
+
+
+Result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList":
+  2.697 ±(99.9%) 0.010 us/op [Average]
+  (min, avg, max) = (2.681, 2.697, 2.715), stdev = 0.009
+  CI (99.9%): [2.687, 2.707] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList:gc.alloc.rate":
+  7086.051 ±(99.9%) 26.252 MB/sec [Average]
+  (min, avg, max) = (7037.695, 7086.051, 7126.768), stdev = 24.556
+  CI (99.9%): [7059.799, 7112.303] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList:gc.alloc.rate.norm":
+  20040.017 ±(99.9%) 0.001 B/op [Average]
+  (min, avg, max) = (20040.017, 20040.017, 20040.017), stdev = 0.001
+  CI (99.9%): [20040.017, 20040.017] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList:gc.count":
+  272.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (17.000, 18.133, 19.000), stdev = 0.640
+  CI (99.9%): [272.000, 272.000] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList:gc.time":
+  160.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (10.000, 10.667, 12.000), stdev = 0.617
+  CI (99.9%): [160.000, 160.000] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+10-569
+# VM invoker: /Library/Java/JavaVirtualMachines/jdk-28.jdk/Contents/Home/bin/java
+# VM options: --enable-preview --enable-preview
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: com.falderete.valhalla.GenericBoundaryBenchmark.createValueList
+# Parameters: (size = 10000)
+
+# Run progress: 83.33% complete, ETA 00:00:30
+# Fork: 1 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 27.890 us/op
+# Warmup Iteration   2: 24.527 us/op
+# Warmup Iteration   3: 26.716 us/op
+# Warmup Iteration   4: 24.620 us/op
+# Warmup Iteration   5: 24.976 us/op
+Iteration   1: 24.422 us/op
+                 gc.alloc.rate:      7810.341 MB/sec
+                 gc.alloc.rate.norm: 200040.156 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            12.000 ms
+
+Iteration   2: 25.111 us/op
+                 gc.alloc.rate:      7595.572 MB/sec
+                 gc.alloc.rate.norm: 200040.161 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   3: 26.322 us/op
+                 gc.alloc.rate:      7246.354 MB/sec
+                 gc.alloc.rate.norm: 200040.168 B/op
+                 gc.count:           17.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   4: 25.094 us/op
+                 gc.alloc.rate:      7601.134 MB/sec
+                 gc.alloc.rate.norm: 200040.159 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   5: 24.894 us/op
+                 gc.alloc.rate:      7661.837 MB/sec
+                 gc.alloc.rate.norm: 200040.159 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            12.000 ms
+
+
+# Run progress: 88.89% complete, ETA 00:00:20
+# Fork: 2 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 27.666 us/op
+# Warmup Iteration   2: 24.463 us/op
+# Warmup Iteration   3: 26.969 us/op
+# Warmup Iteration   4: 24.909 us/op
+# Warmup Iteration   5: 25.053 us/op
+Iteration   1: 24.604 us/op
+                 gc.alloc.rate:      7752.534 MB/sec
+                 gc.alloc.rate.norm: 200040.156 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   2: 24.448 us/op
+                 gc.alloc.rate:      7802.183 MB/sec
+                 gc.alloc.rate.norm: 200040.155 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            12.000 ms
+
+Iteration   3: 24.617 us/op
+                 gc.alloc.rate:      7748.409 MB/sec
+                 gc.alloc.rate.norm: 200040.156 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   4: 24.601 us/op
+                 gc.alloc.rate:      7753.738 MB/sec
+                 gc.alloc.rate.norm: 200040.156 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   5: 24.461 us/op
+                 gc.alloc.rate:      7797.594 MB/sec
+                 gc.alloc.rate.norm: 200040.156 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            11.000 ms
+
+
+# Run progress: 94.44% complete, ETA 00:00:10
+# Fork: 3 of 3
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/falderete/valhalla-benchmarks/valhalla-benchmarks/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 27.435 us/op
+# Warmup Iteration   2: 24.752 us/op
+# Warmup Iteration   3: 26.951 us/op
+# Warmup Iteration   4: 24.626 us/op
+# Warmup Iteration   5: 24.804 us/op
+Iteration   1: 24.348 us/op
+                 gc.alloc.rate:      7833.988 MB/sec
+                 gc.alloc.rate.norm: 200040.154 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            12.000 ms
+
+Iteration   2: 24.406 us/op
+                 gc.alloc.rate:      7815.558 MB/sec
+                 gc.alloc.rate.norm: 200040.155 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            12.000 ms
+
+Iteration   3: 24.599 us/op
+                 gc.alloc.rate:      7754.051 MB/sec
+                 gc.alloc.rate.norm: 200040.156 B/op
+                 gc.count:           18.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   4: 24.854 us/op
+                 gc.alloc.rate:      7674.071 MB/sec
+                 gc.alloc.rate.norm: 200040.158 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            12.000 ms
+
+Iteration   5: 24.444 us/op
+                 gc.alloc.rate:      7803.303 MB/sec
+                 gc.alloc.rate.norm: 200040.156 B/op
+                 gc.count:           19.000 counts
+                 gc.time:            12.000 ms
+
+
+
+Result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList":
+  24.748 ±(99.9%) 0.534 us/op [Average]
+  (min, avg, max) = (24.348, 24.748, 26.322), stdev = 0.499
+  CI (99.9%): [24.215, 25.282] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList:gc.alloc.rate":
+  7710.044 ±(99.9%) 159.625 MB/sec [Average]
+  (min, avg, max) = (7246.354, 7710.044, 7833.988), stdev = 149.313
+  CI (99.9%): [7550.420, 7869.669] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList:gc.alloc.rate.norm":
+  200040.157 ±(99.9%) 0.004 B/op [Average]
+  (min, avg, max) = (200040.154, 200040.157, 200040.168), stdev = 0.003
+  CI (99.9%): [200040.154, 200040.161] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList:gc.count":
+  279.000 ±(99.9%) 0.001 counts [Sum]
+  (min, avg, max) = (17.000, 18.600, 19.000), stdev = 0.632
+  CI (99.9%): [279.000, 279.000] (assumes normal distribution)
+
+Secondary result "com.falderete.valhalla.GenericBoundaryBenchmark.createValueList:gc.time":
+  172.000 ±(99.9%) 0.001 ms [Sum]
+  (min, avg, max) = (11.000, 11.467, 12.000), stdev = 0.516
+  CI (99.9%): [172.000, 172.000] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:03:06
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                                        (size)  Mode  Cnt       Score     Error   Units
+GenericBoundaryBenchmark.createConcreteArray                       1000  avgt   15       0.700 ±   0.009   us/op
+GenericBoundaryBenchmark.createConcreteArray:gc.alloc.rate         1000  avgt   15    5472.571 ±  69.686  MB/sec
+GenericBoundaryBenchmark.createConcreteArray:gc.alloc.rate.norm    1000  avgt   15    4016.004 ±   0.001    B/op
+GenericBoundaryBenchmark.createConcreteArray:gc.count              1000  avgt   15     219.000            counts
+GenericBoundaryBenchmark.createConcreteArray:gc.time               1000  avgt   15     133.000                ms
+GenericBoundaryBenchmark.createConcreteArray                      10000  avgt   15       6.823 ±   0.045   us/op
+GenericBoundaryBenchmark.createConcreteArray:gc.alloc.rate        10000  avgt   15    5592.402 ±  36.659  MB/sec
+GenericBoundaryBenchmark.createConcreteArray:gc.alloc.rate.norm   10000  avgt   15   40016.043 ±   0.001    B/op
+GenericBoundaryBenchmark.createConcreteArray:gc.count             10000  avgt   15     228.000            counts
+GenericBoundaryBenchmark.createConcreteArray:gc.time              10000  avgt   15     138.000                ms
+GenericBoundaryBenchmark.createObjectArray                         1000  avgt   15       1.845 ±   0.149   us/op
+GenericBoundaryBenchmark.createObjectArray:gc.alloc.rate           1000  avgt   15   10390.324 ± 669.721  MB/sec
+GenericBoundaryBenchmark.createObjectArray:gc.alloc.rate.norm      1000  avgt   15   20016.012 ±   0.001    B/op
+GenericBoundaryBenchmark.createObjectArray:gc.count                1000  avgt   15     330.000            counts
+GenericBoundaryBenchmark.createObjectArray:gc.time                 1000  avgt   15     199.000                ms
+GenericBoundaryBenchmark.createObjectArray                        10000  avgt   15      18.137 ±   0.205   us/op
+GenericBoundaryBenchmark.createObjectArray:gc.alloc.rate          10000  avgt   15   10516.464 ± 119.469  MB/sec
+GenericBoundaryBenchmark.createObjectArray:gc.alloc.rate.norm     10000  avgt   15  200016.115 ±   0.001    B/op
+GenericBoundaryBenchmark.createObjectArray:gc.count               10000  avgt   15     334.000            counts
+GenericBoundaryBenchmark.createObjectArray:gc.time                10000  avgt   15     209.000                ms
+GenericBoundaryBenchmark.createValueList                           1000  avgt   15       2.697 ±   0.010   us/op
+GenericBoundaryBenchmark.createValueList:gc.alloc.rate             1000  avgt   15    7086.051 ±  26.252  MB/sec
+GenericBoundaryBenchmark.createValueList:gc.alloc.rate.norm        1000  avgt   15   20040.017 ±   0.001    B/op
+GenericBoundaryBenchmark.createValueList:gc.count                  1000  avgt   15     272.000            counts
+GenericBoundaryBenchmark.createValueList:gc.time                   1000  avgt   15     160.000                ms
+GenericBoundaryBenchmark.createValueList                          10000  avgt   15      24.748 ±   0.534   us/op
+GenericBoundaryBenchmark.createValueList:gc.alloc.rate            10000  avgt   15    7710.044 ± 159.625  MB/sec
+GenericBoundaryBenchmark.createValueList:gc.alloc.rate.norm       10000  avgt   15  200040.157 ±   0.004    B/op
+GenericBoundaryBenchmark.createValueList:gc.count                 10000  avgt   15     279.000            counts
+GenericBoundaryBenchmark.createValueList:gc.time                  10000  avgt   15     172.000                ms
+
+Benchmark result is saved to ../results/generic-boundary-storage.json

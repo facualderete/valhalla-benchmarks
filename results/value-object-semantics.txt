@@ -1,0 +1,7 @@
+IdentityPoint:
+i1 == i2: false
+has identity: true
+
+ValuePoint:
+v1 == v2: true
+has identity: false
