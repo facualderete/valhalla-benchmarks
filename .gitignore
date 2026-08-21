@@ -1,0 +1,74 @@
+# =========================================================================
+# Maven Build Artifacts
+# =========================================================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Avoid committing the embedded Maven Wrapper binary jar (if using wrapper)
+# However, you SHOULD commit '.mvn/wrapper/maven-wrapper.properties' and 'mvnw'
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================================================================
+# Compiled Java Files
+# =========================================================================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Crash logs
+hs_err_pid*
+replay_pid*
+
+# =========================================================================
+# IDE & Editor Specific Files
+# =========================================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+.factorypath
+*.launch
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Visual Studio Code
+.vscode/
+
+# =========================================================================
+# Operating System & Log Files
+# =========================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
